@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/db.sqlite3
+backend/staticfiles/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Env and editor
+.env
+.env.local
+*.local
+.DS_Store
+.idea/
+.vscode/
+.claude/
