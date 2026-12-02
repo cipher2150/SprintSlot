@@ -6,7 +6,7 @@ SprintSlot is a deadline-aware task scheduler. You enter tasks (duration, deadli
 
 There is no LLM or AI API anywhere. Every explanation comes from deterministic string templates.
 
-**Live demo:** [https://sprintslot.vercel.app/schedule]click "Try the live demo" to get a private guest account with sample data.
+**Live demo:** [https://sprintslot.vercel.app/schedule] click "Try the live demo" to get a private guest account with sample data.
 
 ![SprintSlot schedule view](docs/screenshot.png)
 _Replace `docs/screenshot.png` with a GIF of your deployed demo._
