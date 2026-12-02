@@ -215,3 +215,9 @@ def test_today_lists_todays_blocks(alice, make_task, frozen):
     [block] = body["blocks"]
     assert block["title"] == "Today's work" and block["status"] == "todo" and block["project"]["name"] == "Default"
     assert block["start"] == "2024-12-02T09:00:00+00:00" and block["end"] == "2024-12-02T11:00:00+00:00"
+
+
+def test_guest_accepts_legacy_timezone_alias(client, db):
+    # Browsers may report backward-compatible names that slim Debian images no longer ship.
+    res = client.post("/api/auth/guest/", {"timezone": "Asia/Calcutta"}, content_type="application/json")
+    assert res.status_code == 201
